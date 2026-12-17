@@ -1,0 +1,16 @@
+{
+  "name": "dawai-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "سيرفر دوائي: بيراقب الجرعات الفايتة وبيبعت تنبيه لموبايل القريب",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/server.test.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.0.0",
+    "firebase-admin": "^13.0.0"
+  }
+}
